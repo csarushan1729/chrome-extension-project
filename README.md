@@ -41,7 +41,7 @@ This repository contains the following folders:
 
 1. **Clone the Repository**  
    ```bash
-   git clone //Nee github link pettu
+   git clone https://github.com/csarushan1729/chrome-extension-project.git
    ```
 
 2. **Load the Extension in Chrome**  

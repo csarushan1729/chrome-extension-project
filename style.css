@@ -1,0 +1,283 @@
+/* ===================== */
+/* RESET */
+/* ===================== */
+* {
+  box-sizing: border-box;
+  font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+}
+
+/* ===================== */
+/* BODY */
+/* ===================== */
+body {
+  width: 360px;
+  margin: 0;
+  background: #020617;
+  color: #e5e7eb;
+}
+
+/* ===================== */
+/* APP CONTAINER */
+/* ===================== */
+.app {
+  position: relative;
+  padding: 14px;
+  background: rgba(30, 41, 59, 0.88);
+  backdrop-filter: blur(14px);
+  min-height: 100vh;
+}
+
+/* ===================== */
+/* THEME TOGGLE */
+/* ===================== */
+#themeToggle {
+  position: absolute;
+  top: 10px;
+  right: 12px;
+  background: rgba(255, 255, 255, 0.08);
+  border: none;
+  border-radius: 50%;
+  width: 34px;
+  height: 34px;
+  font-size: 16px;
+  cursor: pointer;
+  color: #e5e7eb;
+}
+
+#themeToggle:hover {
+  background: rgba(255, 255, 255, 0.15);
+}
+
+/* ===================== */
+/* HEADER */
+/* ===================== */
+h3 {
+  text-align: center;
+  margin: 6px 0 14px;
+  font-size: 18px;
+  font-weight: 700;
+  color: #93c5fd;
+}
+
+/* ===================== */
+/* TITLE */
+/* ===================== */
+#title {
+  background: rgba(51, 65, 85, 0.9);
+  border-left: 4px solid #6366f1;
+  padding: 10px 12px;
+  border-radius: 12px;
+  font-size: 14px;
+  font-weight: 600;
+  margin-bottom: 12px;
+  /* display: none; */
+}
+
+/* ===================== */
+/* INPUT */
+/* ===================== */
+#question {
+  width: 100%;
+  height: 70px;
+  resize: none;
+  padding: 10px;
+  font-size: 13px;
+  border-radius: 12px;
+  border: 1px solid #334155;
+  background: #020617;
+  color: #e5e7eb;
+  margin-bottom: 10px;
+}
+
+#question::placeholder {
+  color: #94a3b8;
+}
+
+#question:focus {
+  outline: none;
+  border-color: #6366f1;
+}
+
+/* ===================== */
+/* BUTTON */
+/* ===================== */
+#ask {
+  width: 100%;
+  padding: 11px;
+  font-size: 14px;
+  font-weight: 600;
+  border-radius: 12px;
+  border: none;
+  cursor: pointer;
+  margin-bottom: 14px;
+  background: linear-gradient(135deg, #6366f1, #4f46e5);
+  color: white;
+}
+
+/* ===================== */
+/* CHAT */
+/* ===================== */
+#output {
+  max-height: 300px;
+  overflow-y: auto;
+  padding-right: 4px;
+}
+
+/* ===================== */
+/* SCROLLBAR */
+/* ===================== */
+#output::-webkit-scrollbar {
+  width: 6px;
+}
+
+#output::-webkit-scrollbar-track {
+  background: transparent;
+}
+
+#output::-webkit-scrollbar-thumb {
+  background: rgba(148, 163, 184, 0.35);
+  border-radius: 6px;
+}
+
+#output::-webkit-scrollbar-thumb:hover {
+  background: rgba(148, 163, 184, 0.6);
+}
+
+.header {
+  position: relative;
+  padding: 12px;
+  text-align: center;
+  border-bottom: 1px solid #1f2937;
+}
+
+.header h3 {
+  margin: 0;
+  font-size: 18px;
+  color: #93c5fd;
+}
+
+/* Dustbin button */
+.clear-chat-icon {
+  position: absolute;
+  right: 12px;
+  top: 12px;
+  background: transparent;
+  border: none;
+  font-size: 16px;
+  color: #9ca3af;
+  cursor: pointer;
+  padding: 4px;
+  border-radius: 6px;
+}
+
+.clear-chat-icon:hover {
+  background: rgba(248, 113, 113, 0.12);
+  color: #f87171;
+}
+
+/* ===================== */
+/* CHAT BLOCK */
+/* ===================== */
+.chat-block {
+  display: flex;
+  flex-direction: column;
+  margin-bottom: 14px;
+}
+
+.chat-role {
+  font-size: 11px;
+  margin-bottom: 6px;
+  opacity: 0.85;
+}
+
+.chat-content {
+  max-width: 75%;
+  padding: 12px 14px;
+  border-radius: 18px;
+  font-size: 13px;
+  line-height: 1.6;
+  word-break: break-word;
+}
+
+/* ===================== */
+/* YOU */
+/* ===================== */
+.chat-block.you {
+  align-items: flex-end;
+}
+
+.chat-block.you .chat-role {
+  color: #60a5fa;
+}
+
+.chat-block.you .chat-content {
+  background: rgba(59, 130, 246, 0.25);
+  border: 1px solid rgba(59, 130, 246, 0.45);
+  color: #e5e7eb;
+}
+
+/* ===================== */
+/* MENTOR */
+/* ===================== */
+.chat-block:not(.you) {
+  align-items: flex-start;
+}
+
+.chat-block:not(.you) .chat-role {
+  color: #4ade80;
+}
+
+.chat-block:not(.you) .chat-content {
+  background: rgba(34, 197, 94, 0.25);
+  border: 1px solid rgba(34, 197, 94, 0.45);
+  color: #dcfce7;
+}
+
+
+/* ===================== */
+/* LIGHT THEME */
+/* ===================== */
+body[data-theme="light"] {
+  background: #eef2ff;
+}
+
+body[data-theme="light"] .app {
+  background: rgba(255, 255, 255, 0.9);
+  color: #111827;
+}
+
+body[data-theme="light"] #question {
+  background: #f8fafc;
+  color: #111827;
+}
+
+body[data-theme="light"] .chat-block.you .chat-content {
+  background: #dbeafe;
+  border-color: #93c5fd;
+  color: #111827;
+}
+
+body[data-theme="light"] .chat-block:not(.you) .chat-content {
+  background: #ecfdf5;
+  border-color: #86efac;
+  color: #064e3b;
+}
+
+.typing {
+  font-size: 12px;
+  color: #9ca3af;
+  padding: 6px 10px;
+}
+
+.typing span {
+  animation: blink 1.4s infinite both;
+}
+
+.typing span:nth-child(2) { animation-delay: .2s; }
+.typing span:nth-child(3) { animation-delay: .4s; }
+
+@keyframes blink {
+  0% { opacity: .2 }
+  20% { opacity: 1 }
+  100% { opacity: .2 }
+}

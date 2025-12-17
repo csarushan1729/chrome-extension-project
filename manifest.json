@@ -1,0 +1,23 @@
+{
+  "manifest_version": 3,
+  "name": "DSA Mentor (Lite)",
+  "version": "1.0",
+  "description": "Personal AI mentor for LeetCode problems",
+  "permissions": ["activeTab"],
+  "host_permissions": [
+  "https://leetcode.com/*",
+  "https://generativelanguage.googleapis.com/*"
+],
+  "background": {
+    "service_worker": "background.js"
+  },
+  "content_scripts": [
+    {
+      "matches": ["https://leetcode.com/problems/*"],
+      "js": ["content.js"]
+    }
+  ],
+  "action": {
+    "default_popup": "popup.html"
+  }
+}
